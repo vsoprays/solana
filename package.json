@@ -1,0 +1,34 @@
+{
+  "name": "base-test",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint --no-inline-config --max-warnings=0 || true"
+  },
+  "dependencies": {
+    "@base-org/account": "~2.4.0",
+    "@coinbase/wallet-sdk": "~4.3.6",
+    "@gemini-wallet/core": "^0.3.2",
+    "@metamask/sdk": "^0.33.1",
+    "@reown/appkit": "1.7.18",
+    "@reown/appkit-adapter-solana": "^1.8.14",
+    "@reown/appkit-adapter-wagmi": "1.7.18",
+    "@safe-global/safe-apps-provider": "^0.18.6",
+    "@safe-global/safe-apps-sdk": "~9.1.0",
+    "@tanstack/query-core": "5.56.2",
+    "@tanstack/react-query": "5.56.2",
+    "@walletconnect/ethereum-provider": "~2.21.1",
+    "next": "14.2.32",
+    "porto": "^0.2.37",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "viem": "2.37.9",
+    "wagmi": "2.12.14"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
